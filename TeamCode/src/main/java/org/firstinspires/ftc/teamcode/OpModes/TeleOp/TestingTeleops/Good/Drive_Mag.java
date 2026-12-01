@@ -25,10 +25,8 @@ import org.firstinspires.ftc.teamcode.Utils.RobotSystem;
 import org.firstinspires.ftc.teamcode.Utils.pedroPathing.Constants;
 
 @Configurable
-@TeleOp(name = "MAG + DRIVE TEST AHHH")
+@TeleOp(name = "MAG + DRIVE TEST")
 public class Drive_Mag extends LinearOpMode {
-    //initialize hood at top, ha should start at 1, min is around 0.18
-
     DriveSubsystem drive;
     MagSubsystem mag;
 

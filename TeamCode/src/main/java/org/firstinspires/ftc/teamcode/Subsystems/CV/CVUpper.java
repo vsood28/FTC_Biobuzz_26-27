@@ -76,13 +76,6 @@ public class CVUpper {
             data = Arrays.asList((double)id,relX,relY, relZ, fieldX,fieldY,distanceInches,bearing);
             tagData.add(data);
         }
-        TeachingPipeline pipline = new TeachingPipeline();
-        VisionPortal vp;
-        vp = new VisionPortal.Builder()
-                .addProcessor((VisionProcessor) pipline)
-                .build();
-
-
         return tagData;
     }
 }

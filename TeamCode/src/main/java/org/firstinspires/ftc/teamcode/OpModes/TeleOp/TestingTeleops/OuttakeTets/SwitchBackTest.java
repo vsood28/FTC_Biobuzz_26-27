@@ -1,20 +1,15 @@
 package org.firstinspires.ftc.teamcode.OpModes.TeleOp.TestingTeleops.OuttakeTets;
 
 import com.arcrobotics.ftclib.hardware.motors.Motor;
-import com.bylazar.ftcontrol.panels.plugins.html.primitives.P;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
-import com.qualcomm.robotcore.hardware.DcMotorEx;
 
-import org.firstinspires.ftc.teamcode.OpModes.TeleOp.TestingTeleops.Good.FMotorTest;
 import org.firstinspires.ftc.teamcode.Subsystems.Outtake.Turret;
-import com.arcrobotics.ftclib.hardware.motors.Motor;
+
 import com.bylazar.ftcontrol.panels.configurables.annotations.Configurable;
 import com.pedropathing.follower.Follower;
 import com.pedropathing.geometry.Pose;
-import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
-import com.qualcomm.robotcore.hardware.DcMotor;
 
 import org.firstinspires.ftc.teamcode.Subsystems.Drive.DriveSubsystem;
 import org.firstinspires.ftc.teamcode.Utils.pedroPathing.Constants;

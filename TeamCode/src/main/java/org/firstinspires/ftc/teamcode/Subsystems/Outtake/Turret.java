@@ -11,8 +11,6 @@ import com.qualcomm.robotcore.util.Range;
 public class Turret {
 
 
-    /// WHEN U INNITILIZE THE TURRET HAS TO START AT 0 DEG AND THE ROBOT HAS TO BE 90 DEG
-
     public PIDController pid;
     public static double p = 0.0055;
     public static double i = 0.00;

@@ -47,12 +47,10 @@ public class ShooterSubsystem {
     }
 
     public double VeloRequiredRegression(double distance){
-        //whtvr the regression equation is
         return distance*2;
     }
 
     public double AngleRequired(double power){
-        //whtvr the regression equation is
         return power*2;
     }
     public void shoot(){}
